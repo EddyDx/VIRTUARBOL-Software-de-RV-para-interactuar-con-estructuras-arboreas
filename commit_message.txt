@@ -1,0 +1,29 @@
+feat: implementar sistema educativo BST en VR para Meta Quest 2
+
+Sistema completo de aprendizaje interactivo de Arboles Binarios de Busqueda 
+en realidad virtual usando Unity y Meta XR SDK 66.0.0.
+
+Características principales:
+- Ejercicio de inserción BST con validación en tiempo real
+- Interacción VR con agarrado físico de nodos (DistanceGrabbable)
+- Zonas de colocación dinámicas con validación pedagógica
+- Feedback visual y háptico para colocación correcta/incorrecta
+- Conexiones visuales animadas (LineRenderer) con colores LED
+- Sistema de materiales con gestión singleton
+- UI en VR para control de altura del árbol
+- Herramientas de debug para testing (laser VR, validadores)
+
+Estructura del proyecto:
+- Core/: Nodo lógico (BSTNode) y gestor central (BSTTreeManager)
+- Visual/: Renderizado de nodos y conexiones
+- Interaction/: Zonas de colocación y controles de altura
+- Exercises/: Sistema base de ejercicios + ejercicio de inserción
+- Debug/: Herramientas de diagnóstico VR
+
+Tecnologías:
+- Unity 3D (Motor principal)
+- Meta XR SDK 66.0.0 (OVRGrabbable, OVRInput, OVRRaycaster)
+- TextMeshPro (UI avanzada)
+- C# .NET/Mono
+
+Target: Meta Quest 2 standalone VR
