@@ -1,0 +1,111 @@
+# ===================================
+# Unity Generated Files
+# ===================================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ===================================
+# Visual Studio / Rider Cache
+# ===================================
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===================================
+# Unity Crash Logs
+# ===================================
+sysinfo.txt
+*.stackdump
+
+# ===================================
+# Unity Meta Files (keep .meta files!)
+# ===================================
+# NO ignorar .meta files - son importantes
+
+# ===================================
+# OS Generated Files
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===================================
+# Asset Store Packages (Third Party)
+# ===================================
+Assets/Brick Project Studio/
+Assets/Megapoly.Art/
+Assets/iPoly3D/
+Assets/Old_USSR_Lamp/
+Assets/PBR Table/
+Assets/SoftEffects/
+Assets/Standard Assets/
+Assets/Assitent/
+Assets/Player/
+Assets/3D model/
+
+# ===================================
+# Unity Default Packages
+# ===================================
+Assets/TextMesh Pro/
+Assets/TutorialInfo/
+
+# ===================================
+# SDK y Plugins (Meta/Oculus)
+# ===================================
+Assets/Oculus/
+Assets/XR/
+Assets/StarterSamples/
+Assets/Plugins/
+Assets/Adaptive Performance/
+Assets/Editor/com.unity.mobile.notifications/
+
+# ===================================
+# Resources que pueden ser grandes
+# ===================================
+# Si Resources contiene solo cosas del SDK, descoméntalo:
+# Assets/Resources/
+
+# ===================================
+# Android Build Files
+# ===================================
+Android/
+*.apk
+*.aab
+
+# ===================================
+# MANTENER ESTOS ARCHIVOS IMPORTANTES
+# ===================================
+# Assets/Scripts/**
+# Assets/Scenes/**
+# Assets/Prefabs/BSTSystem/**
+# Assets/Prefabs/Neural.prefab
+# Assets/Material/BSTSystem/**
+# Assets/Material/Colores/**
+# Assets/Material/CuboAzul.mat
+# Assets/Material/CuboRojo.mat
+# Packages/manifest.json
+# ProjectSettings/**
